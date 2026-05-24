@@ -1,8 +1,9 @@
 [workspace]
 members = [
+    "crates/engine-api",
     # binary
     "bins/revme",
-
+    
     # libraries
     "crates/revm",
     "crates/primitives",
